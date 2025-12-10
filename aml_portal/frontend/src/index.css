@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-betway-black: #000000;
+  --color-betway-dark: #1a1a1a;
+  --color-betway-gray: #2d2d2d;
+  --color-betway-green: #00a000;
+  --color-betway-lightGreen: #00c000;
+  --color-betway-text: #e0e0e0;
+  --color-betway-muted: #888888;
+
+  --color-status-approved: #00a000;
+  --color-status-flagged: #ff4444;
+  --color-status-pending: #ffbb33;
+
+  --font-sans: Inter, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-betway-black text-betway-text font-sans;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-betway-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-betway-gray rounded;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-betway-muted;
+}
